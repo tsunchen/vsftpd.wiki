@@ -1,6 +1,6 @@
 Welcome to the vsftpd wiki!
 
-[2017-06-24]:
+[2017-06-25]:
 vsftp的继续探究
 1. ftp.nlst 以列表的方式列出当前目录下的所有文件；
 2. ftp.cwd(r'pub') 修改路径；
